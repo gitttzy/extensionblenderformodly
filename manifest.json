@@ -1,0 +1,16 @@
+{
+  "id": "export-blend",
+  "name": "Export to Blender (.blend)",
+  "version": "0.1.0",
+  "description": "Simpan mesh (GLB/GLTF/OBJ) sebagai file .blend lewat Blender headless, lalu teruskan mesh ke node berikutnya.",
+  "type": "process",
+  "entry": "processor.js",
+  "nodes": [
+    {
+      "id": "export_blend",
+      "name": "Export .blend",
+      "input": "mesh",
+      "output": "mesh"
+    }
+  ]
+}
